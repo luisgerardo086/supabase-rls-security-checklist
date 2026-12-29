@@ -1,0 +1,27 @@
+{
+  "name": "supabase-rls-security-checklist",
+  "version": "1.0.0",
+  "description": "Defensive checklist and zero-dependency scripts to audit your own Supabase/Postgres app: RLS, leaked keys, source maps and security headers.",
+  "type": "module",
+  "bin": {
+    "audit-headers": "./bin/audit-headers.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "audit:headers": "node bin/audit-headers.js",
+    "scan:frontend": "node scripts/scan-frontend-bundle.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "supabase",
+    "postgres",
+    "rls",
+    "security-headers",
+    "csp",
+    "appsec",
+    "checklist"
+  ],
+  "license": "MIT"
+}
